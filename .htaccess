@@ -1,0 +1,25 @@
+# Molecule site (Apache / LiteSpeed on Hostinger)
+DirectoryIndex index.php index.html
+Options -Indexes
+
+# Private folders and files: never served.
+RedirectMatch 404 ^/(inc|data|storage)(/|$)
+RedirectMatch 404 ^/(README\.md|\.git.*|\.gitignore)$
+
+AddType image/webp .webp
+
+# Long cache for static assets (file names change when the file changes).
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 1 month"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType text/css "access plus 1 week"
+  ExpiresByType application/javascript "access plus 1 week"
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml
+</IfModule>

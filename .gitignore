@@ -1,0 +1,5 @@
+# Live data written by the admin panel. Never commit, never overwrite on deploy.
+/storage/*
+!/storage/.htaccess
+/uploads/*
+!/uploads/.htaccess
