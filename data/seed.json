@@ -1,0 +1,523 @@
+{
+  "version": 1,
+  "providers": [
+    {
+      "id": "chapter-one-solutions",
+      "name": "Chapter One Solutions",
+      "tag": "",
+      "subtitle": "Training wheels for your business",
+      "description": "Helping startups and small-medium businesses address the need for accounting & compliance in an affordable, sustainable and transparent manner. Our specialized annual subscription model holds your hand for a full year and builds your capacity to run your business effectively and compliant with all laws and regulations applicable to you.",
+      "logo": "assets/img/sp-chapter-one.png",
+      "wide": true,
+      "visible": true,
+      "colors": {
+        "bg": "#E4E4E4",
+        "bg_hover": "#FFDFBC",
+        "ink": "#000000",
+        "ink_alpha": 1.0
+      },
+      "subtitle_size": 22,
+      "logo_height": 100,
+      "items": [
+        {
+          "title": "Annual Subscription",
+          "price": "Rs. 120,000 / year",
+          "description": "Provides you access to a full year of service covering monthly, quarterly, and annual compliance of your business, including statutory external audit by Hina Shahrukh & Co., Chartered Accountants."
+        }
+      ]
+    },
+    {
+      "id": "hina-shahrukh-co",
+      "name": "Hina Shahrukh & Co.",
+      "tag": "",
+      "subtitle": "Chartered Accountants",
+      "description": "Bound by high ethical standards of Chartered Accountants, HSCO provides audit and assurance services to corporates and development sector organizations across 5 continents.",
+      "logo": "assets/img/sp-hsco.png",
+      "wide": false,
+      "visible": true,
+      "colors": {
+        "bg": "#E4F4FF",
+        "bg_hover": "#B0DEFD",
+        "ink": "#043464",
+        "ink_alpha": 0.88
+      },
+      "subtitle_size": 22,
+      "logo_height": 110,
+      "items": [
+        {
+          "title": "Audit",
+          "price": "Rs. 75,000",
+          "description": "Statutory audit of your business as per the International Auditing Standards."
+        }
+      ]
+    },
+    {
+      "id": "hikari",
+      "name": "Hikari",
+      "tag": "Overseas Employment Promoter",
+      "subtitle": "Unleash Your Growth Potential",
+      "description": "Specializes in providing comprehensive HR services covering training, international recruitment, candidate selection and placement across the globe.",
+      "logo": "assets/img/sp-hikari.png",
+      "wide": false,
+      "visible": true,
+      "colors": {
+        "bg": "#FFC6A5",
+        "bg_hover": "#FDAD7E",
+        "ink": "#642504",
+        "ink_alpha": 0.88
+      },
+      "subtitle_size": 17,
+      "logo_height": 100,
+      "items": [
+        {
+          "title": "Local hiring",
+          "price": "One salary",
+          "description": ""
+        },
+        {
+          "title": "Global hiring",
+          "price": "Two salaries",
+          "description": "Get the right talent in your team without the hassle of recruitment steps. Let us give you a short list of candidates, ready for interview."
+        }
+      ]
+    },
+    {
+      "id": "flight-connection",
+      "name": "Flight Connection",
+      "tag": "",
+      "subtitle": "Your Travel is Our Business",
+      "description": "Regional, service-oriented travel solutions, known for quality and efficiency. Get ease of mind by through a travel agent and retain the ability to make on-the-fly changes to your travel plans.",
+      "logo": "assets/img/sp-flight-connection.png",
+      "wide": false,
+      "visible": true,
+      "colors": {
+        "bg": "#B8DFFF",
+        "bg_hover": "#8DCCFF",
+        "ink": "#2C46A8",
+        "ink_alpha": 0.85
+      },
+      "subtitle_size": 19,
+      "logo_height": 100,
+      "items": [
+        {
+          "title": "Air tickets",
+          "price": "Rs. 2,500*",
+          "description": "Make last minute changes and solve issues that arise during travel through our dedicated travel agents.\n\n*Price pertains to service charges and varies based on circumstances."
+        }
+      ]
+    },
+    {
+      "id": "whacko-techworks",
+      "name": "Whacko Techworks",
+      "tag": "",
+      "subtitle": "Lawyer in your pocket",
+      "description": "Whether you need to review a contract for prudence or fight a case in court, a team of legal professionals experienced in various fields are available at your fingertips.",
+      "logo": "assets/img/sp-whacko.png",
+      "wide": false,
+      "visible": true,
+      "colors": {
+        "bg": "#ECECEC",
+        "bg_hover": "#DADADA",
+        "ink": "#000000",
+        "ink_alpha": 0.84
+      },
+      "subtitle_size": 22,
+      "logo_height": 100,
+      "items": [
+        {
+          "title": "Legal services",
+          "price": "Rs. 10,000 / hour",
+          "description": "Hire a lawyer at an hourly rate or engage one for a case at a lumpsum amount. Experience fast turn-around time on all services."
+        }
+      ]
+    },
+    {
+      "id": "vector-partners",
+      "name": "Vector Partners",
+      "tag": "",
+      "subtitle": "Advisory and financing",
+      "description": "Get the assistance and mentorship of industry veterans with global experience and streamline your business and yourself.",
+      "logo": "assets/img/sp-vector-partners.png",
+      "wide": false,
+      "visible": true,
+      "colors": {
+        "bg": "#FFDCB8",
+        "bg_hover": "#FFC992",
+        "ink": "#47321A",
+        "ink_alpha": 0.86
+      },
+      "subtitle_size": 22,
+      "logo_height": 100,
+      "items": [
+        {
+          "title": "Investor readiness",
+          "price": "Rs. 500,000",
+          "description": "Engage with a consultant to become investment-ready."
+        },
+        {
+          "title": "Life coaching",
+          "price": "Rs. 50,000 / m",
+          "description": "Be the best you with expert advise and accountability sessions from veteran mentors."
+        }
+      ]
+    },
+    {
+      "id": "go-viral",
+      "name": "Go Viral",
+      "tag": "",
+      "subtitle": "Social media management",
+      "description": "Get seen with the right content and marketing strategies across all your digital and physical media platforms.",
+      "logo": "assets/img/sp-go-viral.png",
+      "wide": false,
+      "visible": true,
+      "colors": {
+        "bg": "#E0E0E0",
+        "bg_hover": "#CBC4C4",
+        "ink": "#1D1D1D",
+        "ink_alpha": 0.86
+      },
+      "subtitle_size": 19,
+      "logo_height": 100,
+      "items": [
+        {
+          "title": "Single channel",
+          "price": "Rs. 50,000 / m",
+          "description": "Copy writing, content generation and marketing strategy for your social media."
+        },
+        {
+          "title": "Multi-channel",
+          "price": "Rs. 75,000 / m",
+          "description": "Send a consistent message across all social media platforms and present a more professional outlook of your business."
+        }
+      ]
+    },
+    {
+      "id": "tariq-khattak",
+      "name": "Tariq Khattak",
+      "tag": "",
+      "subtitle": "Growth coaching",
+      "description": "Gain clarity and focus into yourself and learn the tools for productivity. Reveal your purpose towards drive yourself to excellence in life, career, business and performance as a sportsperson.",
+      "logo": "assets/img/sp-tariq-khattak.png",
+      "wide": false,
+      "visible": true,
+      "colors": {
+        "bg": "#FFCDCD",
+        "bg_hover": "#FFACAC",
+        "ink": "#7B0C13",
+        "ink_alpha": 0.87
+      },
+      "subtitle_size": 22,
+      "logo_height": 100,
+      "items": [
+        {
+          "title": "Mentorship",
+          "price": "Rs. 50,000 / m",
+          "description": "One-to-one sessions with a schedule to give you advice and track your progress towards your goals."
+        }
+      ]
+    },
+    {
+      "id": "technisia",
+      "name": "Technisia",
+      "tag": "",
+      "subtitle": "Engineering software solutions",
+      "description": "Get your projects fast-tracked with the best technical and management talent. Improve quality and efficiency of your systems while retaining control of teams.",
+      "logo": "assets/img/sp-technisia.png",
+      "wide": false,
+      "visible": true,
+      "colors": {
+        "bg": "#D4EBFF",
+        "bg_hover": "#A4D5FF",
+        "ink": "#337DB2",
+        "ink_alpha": 0.87
+      },
+      "subtitle_size": 17,
+      "logo_height": 100,
+      "items": [
+        {
+          "title": "Full stack dev.",
+          "price": "US$ 20 / hour *",
+          "description": "Own the source code and retain the IP of the software developed through an expert, outsourced team.\n\n*Pricing varies based on scope and technology used."
+        }
+      ]
+    },
+    {
+      "id": "orange-catering",
+      "name": "Orange Catering",
+      "tag": "",
+      "subtitle": "Catering services",
+      "description": "Don’t leave your team hungry. Order a flexible quantity and variety of meals for your business anywhere across Rawalpindi and Islamabad.",
+      "logo": "assets/img/sp-orange-catering.png",
+      "wide": false,
+      "visible": true,
+      "colors": {
+        "bg": "#FFE1CD",
+        "bg_hover": "#FFCAA7",
+        "ink": "#A15505",
+        "ink_alpha": 0.85
+      },
+      "subtitle_size": 22,
+      "logo_height": 100,
+      "items": [
+        {
+          "title": "Lunch box",
+          "price": "Rs. 300 / meal",
+          "description": "Order any selection of meals from our menu with a flexible order quantity and location, at off-hours, and with any special dietary requirements."
+        }
+      ]
+    },
+    {
+      "id": "daastan",
+      "name": "Daastan",
+      "tag": "",
+      "subtitle": "Content and publishing",
+      "description": "Our team of literary geeks is rebuilding the foundations of the publishing industry by redefining the ways things were done in past.",
+      "logo": "assets/img/sp-daastan.png",
+      "wide": false,
+      "visible": true,
+      "colors": {
+        "bg": "#AFD9F3",
+        "bg_hover": "#92D5FF",
+        "ink": "#0C4474",
+        "ink_alpha": 0.85
+      },
+      "subtitle_size": 22,
+      "logo_height": 100,
+      "items": [
+        {
+          "title": "Content generation",
+          "price": "Rs. 2,000",
+          "description": "100 words of new content for your digital or physical media, including translation of existing works."
+        },
+        {
+          "title": "Publishing",
+          "price": "Rs. 200,000",
+          "description": "Realize the dream of printing your work with affordable printing & publishing services."
+        }
+      ]
+    },
+    {
+      "id": "mza-holdings",
+      "name": "MZA Holdings",
+      "tag": "",
+      "subtitle": "Shariah advisory",
+      "description": "Embrace your spirituality and bring it with you in your office. Obtain advice what Shariah says about personal and professional matters.",
+      "logo": "assets/img/sp-mza-holdings.png",
+      "wide": false,
+      "visible": true,
+      "colors": {
+        "bg": "#EBF8FF",
+        "bg_hover": "#D5E2E9",
+        "ink": "#0C4C74",
+        "ink_alpha": 0.83
+      },
+      "subtitle_size": 22,
+      "logo_height": 100,
+      "items": [
+        {
+          "title": "Zakat calculation",
+          "price": "Rs. 5,000",
+          "description": "Get your Zakat calculated by our religious scholars and chartered accountants."
+        },
+        {
+          "title": "Contract review",
+          "price": "Rs. 25,000",
+          "description": "Obtain a Fatwah on any contract including partnership deeds to ascertain validity of the transaction in Shariah law."
+        }
+      ]
+    },
+    {
+      "id": "farani-taylor",
+      "name": "Farani Taylor",
+      "tag": "",
+      "subtitle": "Immigration services",
+      "description": "Visit and live across the globe with the assistance of UK’s best solicitors with decades of experience in the most complex cases.",
+      "logo": "assets/img/sp-farani-taylor.svg",
+      "wide": false,
+      "visible": true,
+      "colors": {
+        "bg": "#AAE0FF",
+        "bg_hover": "#9CCDE9",
+        "ink": "#0C4C74",
+        "ink_alpha": 0.83
+      },
+      "subtitle_size": 22,
+      "logo_height": 100,
+      "items": [
+        {
+          "title": "Consulting session",
+          "price": "£100",
+          "description": "Discuss your case with an expert immigration lawyer and get an action plan along with an estimation of total cost of immigration.\n\nGet assistance with visits to the UK."
+        }
+      ]
+    },
+    {
+      "id": "functional-fitness",
+      "name": "Functional Fitness",
+      "tag": "",
+      "subtitle": "Online nutritionist advice",
+      "description": "Visit and live across the globe with the assistance of UK’s best solicitors with decades of experience in the most complex cases.",
+      "logo": "assets/img/sp-functional-fitness.png",
+      "wide": false,
+      "visible": true,
+      "colors": {
+        "bg": "#BDBDFF",
+        "bg_hover": "#A1A1D7",
+        "ink": "#2F2F8A",
+        "ink_alpha": 0.81
+      },
+      "subtitle_size": 21,
+      "logo_height": 100,
+      "items": [
+        {
+          "title": "Nutrition plan",
+          "price": "Rs. 25,000",
+          "description": "Get your diet right to set your diet right. Obtain a nutrition plan from an F45 certified nutritionist and trainer."
+        }
+      ]
+    }
+  ],
+  "partners": [
+    {
+      "id": "hina-shahrukh-group",
+      "name": "Hina Shahrukh Group",
+      "role": "A project of",
+      "logo": "assets/img/partner-hs-group.png",
+      "url": "",
+      "visible": true
+    },
+    {
+      "id": "capital-smart-city",
+      "name": "Capital Smart City",
+      "role": "In collaboration with",
+      "logo": "assets/img/partner-capital-smart-city.png",
+      "url": "",
+      "visible": true
+    },
+    {
+      "id": "silicon-village-rawalpindi",
+      "name": "Silicon Village Rawalpindi",
+      "role": "Part of",
+      "logo": "assets/img/partner-silicon-village-1.png",
+      "url": "",
+      "visible": true
+    },
+    {
+      "id": "silicon-village-lahore",
+      "name": "Silicon Village Lahore",
+      "role": "Part of",
+      "logo": "assets/img/partner-silicon-village-2.png",
+      "url": "",
+      "visible": true
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gallery-1",
+      "variants": [
+        {
+          "src": "assets/img/gallery/gallery-1-480.webp",
+          "w": 480
+        },
+        {
+          "src": "assets/img/gallery/gallery-1-768.webp",
+          "w": 768
+        }
+      ],
+      "width": 768,
+      "height": 1024,
+      "alt": "Molecule event photo",
+      "caption": "",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "gallery-2",
+      "variants": [
+        {
+          "src": "assets/img/gallery/gallery-2-480.webp",
+          "w": 480
+        },
+        {
+          "src": "assets/img/gallery/gallery-2-768.webp",
+          "w": 768
+        }
+      ],
+      "width": 768,
+      "height": 1024,
+      "alt": "Molecule event photo",
+      "caption": "",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "gallery-3",
+      "variants": [
+        {
+          "src": "assets/img/gallery/gallery-3-480.webp",
+          "w": 480
+        },
+        {
+          "src": "assets/img/gallery/gallery-3-960.webp",
+          "w": 960
+        },
+        {
+          "src": "assets/img/gallery/gallery-3-1536.webp",
+          "w": 1536
+        }
+      ],
+      "width": 1536,
+      "height": 1536,
+      "alt": "Molecule event photo",
+      "caption": "",
+      "visible": true,
+      "featured": true
+    },
+    {
+      "id": "gallery-4",
+      "variants": [
+        {
+          "src": "assets/img/gallery/gallery-4-480.webp",
+          "w": 480
+        },
+        {
+          "src": "assets/img/gallery/gallery-4-960.webp",
+          "w": 960
+        },
+        {
+          "src": "assets/img/gallery/gallery-4-1024.webp",
+          "w": 1024
+        }
+      ],
+      "width": 1024,
+      "height": 678,
+      "alt": "Molecule event photo",
+      "caption": "",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "gallery-5",
+      "variants": [
+        {
+          "src": "assets/img/gallery/gallery-5-480.webp",
+          "w": 480
+        },
+        {
+          "src": "assets/img/gallery/gallery-5-960.webp",
+          "w": 960
+        },
+        {
+          "src": "assets/img/gallery/gallery-5-1024.webp",
+          "w": 1024
+        }
+      ],
+      "width": 1024,
+      "height": 576,
+      "alt": "Molecule event photo",
+      "caption": "",
+      "visible": true,
+      "featured": false
+    }
+  ]
+}
